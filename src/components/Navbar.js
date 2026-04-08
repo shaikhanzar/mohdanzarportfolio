@@ -1,7 +1,7 @@
 export default function Navbar() {
   return (
     <nav className="navbar">
-      <h2>Anzar.dev</h2>
+      <h2>Mohd Anzar</h2>
       <div>
         <a href="#about">About</a>
         <a href="#experience">Experience</a>
